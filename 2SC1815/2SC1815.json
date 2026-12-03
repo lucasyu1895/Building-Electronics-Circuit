@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "name": "Untitled",
+  "boards": [
+    {
+      "index": 0,
+      "cols": 63,
+      "x": -48,
+      "y": 480,
+      "locked": false,
+      "angle": 0,
+      "sizeKey": "full",
+      "rails": true
+    },
+    {
+      "index": 1,
+      "cols": 17,
+      "x": 456,
+      "y": 984,
+      "locked": false,
+      "angle": 0,
+      "sizeKey": "mini",
+      "rails": false
+    }
+  ],
+  "parts": [
+    {
+      "id": "c18",
+      "kind": "LED_GREEN",
+      "x": 180.41379310344834,
+      "y": 753.9310344827586,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "cr": 50,
+        "cg": 200,
+        "cb": 80,
+        "colorName": "green"
+      }
+    },
+    {
+      "id": "c19",
+      "kind": "Resistor_1k",
+      "x": 120,
+      "y": 758,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c20",
+      "kind": "BJT_BC547B",
+      "x": 473.14285714285717,
+      "y": 628.1142857142856,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "bjtType": "BC547B"
+      }
+    },
+    {
+      "id": "c21",
+      "kind": "BJT_BC547B",
+      "x": 521.1428571428571,
+      "y": 604.1142857142856,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "bjtType": "BC547B"
+      }
+    },
+    {
+      "id": "c22",
+      "kind": "BJT_BC547B",
+      "x": 569.1428571428571,
+      "y": 580.1142857142856,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "bjtType": "BC547B"
+      }
+    },
+    {
+      "id": "c23",
+      "kind": "Buzzer",
+      "x": 90,
+      "y": 720,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 180
+      }
+    }
+  ],
+  "joints": [],
+  "connections": [
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 9
+      },
+      "b": {
+        "type": "pin",
+        "partId": "c18",
+        "pin": "cathode"
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          152.8900505215449,
+          864
+        ],
+        [
+          152.8900505215449,
+          816.8214346337148
+        ],
+        [
+          168,
+          816.8214346337148
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 5
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 6
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          108,
+          696
+        ],
+        [
+          108,
+          504
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 22,
+        "row": 9
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          120,
+          782.433847522741
+        ],
+        [
+          480.4770645787163,
+          782.433847522741
+        ],
+        [
+          480.4770645787163,
+          792
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 23,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 23
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 25,
+        "row": 8
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 25
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          564,
+          768
+        ],
+        [
+          564,
+          840
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 27,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 27
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 28,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 7,
+        "row": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          636,
+          792
+        ],
+        [
+          636,
+          1008
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 30
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 9,
+        "row": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          684,
+          840
+        ],
+        [
+          684,
+          1008
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_24",
+      "text": "This transistor is wrong. I can't find in website, it was for replacing visualizing. The correct one is 2SC1815, \"1815\".",
+      "x": 120,
+      "y": 312,
+      "w": 620.886870793721,
+      "h": 136.15176164893847,
+      "color": "#c8860a",
+      "fontSize": 30,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    }
+  ],
+  "textLabels": []
+}
