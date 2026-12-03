@@ -1,0 +1,2534 @@
+{
+  "schema": 1,
+  "name": "CD4026_7seg",
+  "boards": [
+    {
+      "index": 0,
+      "cols": 63,
+      "x": 168,
+      "y": 624,
+      "locked": true,
+      "angle": 0,
+      "sizeKey": "full",
+      "rails": true
+    },
+    {
+      "index": 1,
+      "cols": 63,
+      "x": 168,
+      "y": 1080,
+      "locked": false,
+      "angle": 0,
+      "sizeKey": "full",
+      "rails": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "c2",
+      "kind": "Timer555",
+      "x": 302,
+      "y": 792,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "LightBar",
+      "x": 730,
+      "y": 792,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "bits": 8,
+        "ledNames": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "Counter4017",
+      "x": 1046,
+      "y": 792,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "Capacitor_47uF",
+      "x": 236,
+      "y": 808,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 180,
+        "capacitance": "47µF",
+        "charge": 0,
+        "isCustom": false
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "LED_GREEN",
+      "x": 454.3448275862069,
+      "y": 804.4137931034483,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "cr": 50,
+        "cg": 200,
+        "cb": 80,
+        "colorName": "green"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "Resistor_1k",
+      "x": 504,
+      "y": 926,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c23",
+      "kind": "Resistor_10k",
+      "x": 168,
+      "y": 710,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "resistance": "10k",
+        "isCustom": false
+      }
+    },
+    {
+      "id": "c54",
+      "kind": "Battery_9V",
+      "x": -41,
+      "y": 624,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "volts": 5,
+        "voltageLabel": "5",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c55",
+      "kind": "Capacitor_100uF",
+      "x": 420,
+      "y": 768,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "capacitance": "0.1",
+        "charge": 1,
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c60",
+      "kind": "Resistor_1k",
+      "x": 840,
+      "y": 662,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c62",
+      "kind": "Resistor_1k",
+      "x": 816,
+      "y": 662,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c68",
+      "kind": "Counter4017",
+      "x": 470,
+      "y": 1248,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c69",
+      "kind": "SevenSeg",
+      "x": 758,
+      "y": 1224,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c70",
+      "kind": "Resistor_1k",
+      "x": 840,
+      "y": 1406,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c71",
+      "kind": "Resistor_1k",
+      "x": 792,
+      "y": 1118,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    }
+  ],
+  "joints": [],
+  "connections": [
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 7
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 6
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          298.9390809301472,
+          888
+        ],
+        [
+          298.9390809301472,
+          1005.0544019347676
+        ],
+        [
+          312,
+          1005.0544019347676
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 4,
+        "row": 8
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": [
+        [
+          336,
+          878.0150528941047
+        ],
+        [
+          278.67111274754564,
+          878.0150528941047
+        ],
+        [
+          278.67111274754564,
+          910.7620123944148
+        ],
+        [
+          264,
+          910.7620123944148
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c7",
+        "pin": "B"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 3,
+        "row": 7
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 3,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 3
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": [
+        [
+          225.34035013275482,
+          936
+        ],
+        [
+          225.34035013275482,
+          1010.8741457239344
+        ],
+        [
+          240,
+          1010.8741457239344
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 3
+      },
+      "color": "#ecc94b",
+      "locked": false,
+      "pivots": [
+        [
+          336,
+          900.4701108371745
+        ],
+        [
+          398.4314217772513,
+          900.4701108371745
+        ],
+        [
+          398.4314217772513,
+          755.4478616215152
+        ],
+        [
+          360.0706977911737,
+          755.4478616215152
+        ],
+        [
+          360.0706977911737,
+          768
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 8
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 16
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          565.9087289359803,
+          912
+        ],
+        [
+          565.9087289359803,
+          1009.9385183096398
+        ],
+        [
+          552,
+          1009.9385183096398
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 9
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 9
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          373.16948159129777,
+          912
+        ],
+        [
+          373.16948159129777,
+          921.0539139516551
+        ],
+        [
+          469.53910526363904,
+          921.0539139516551
+        ],
+        [
+          469.53910526363904,
+          938.8308348232521
+        ],
+        [
+          480,
+          938.8308348232521
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 14,
+        "row": 1
+      },
+      "color": "#4299e1",
+      "locked": false,
+      "pivots": [
+        [
+          360,
+          711.1021076544524
+        ],
+        [
+          506.4691101570869,
+          711.1021076544524
+        ],
+        [
+          506.4691101570869,
+          720
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 1
+      },
+      "color": "#4299e1",
+      "locked": false,
+      "pivots": [
+        [
+          336,
+          731.0870292840981
+        ],
+        [
+          481.4879581200299,
+          731.0870292840981
+        ],
+        [
+          481.4879581200299,
+          720
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 2
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 2,
+        "row": 2
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          336,
+          755.2354762532532
+        ],
+        [
+          216.6877465272255,
+          755.2354762532532
+        ],
+        [
+          216.6877465272255,
+          744
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 0,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 8
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          168,
+          665.3033289198479
+        ],
+        [
+          348.2551472557258,
+          665.3033289198479
+        ],
+        [
+          348.2551472557258,
+          625.3334856605567
+        ],
+        [
+          360,
+          625.3334856605567
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 9
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          312,
+          677.7939049383764
+        ],
+        [
+          368.2400688853714,
+          677.7939049383764
+        ],
+        [
+          368.2400688853714,
+          625.3334856605567
+        ],
+        [
+          384,
+          625.3334856605567
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c54",
+        "pin": "-"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          2,
+          617.5547826232215
+        ],
+        [
+          133.81587649189746,
+          617.5547826232215
+        ],
+        [
+          133.81587649189746,
+          650.1088765829531
+        ],
+        [
+          168,
+          650.1088765829531
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c54",
+        "pin": "+"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          -24,
+          562.4632389990604
+        ],
+        [
+          168.87413152545457,
+          562.4632389990604
+        ],
+        [
+          168.87413152545457,
+          618.8068631601343
+        ],
+        [
+          167.62205098854182,
+          618.8068631601343
+        ],
+        [
+          167.62205098854182,
+          624
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 62
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 62
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          1698.8469093867302,
+          648
+        ],
+        [
+          1698.8469093867302,
+          1009.9399511170851
+        ],
+        [
+          1656,
+          1009.9399511170851
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 62
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 62
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          1748.7375632096287,
+          624
+        ],
+        [
+          1748.7375632096287,
+          982.0011849762619
+        ],
+        [
+          1656,
+          982.0011849762619
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 2
+      },
+      "b": {
+        "type": "pin",
+        "partId": "c55",
+        "pin": "A"
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          398.19098391378003,
+          744
+        ],
+        [
+          398.19098391378003,
+          744.1742684307745
+        ],
+        [
+          411.08392968275933,
+          744.1742684307745
+        ],
+        [
+          411.08392968275933,
+          756.0754491406016
+        ],
+        [
+          430.9192308658043,
+          756.0754491406016
+        ],
+        [
+          430.9192308658043,
+          768
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c55",
+        "pin": "B"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 11
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          448,
+          689.6271901774007
+        ],
+        [
+          441.82864651647907,
+          689.6271901774007
+        ],
+        [
+          441.82864651647907,
+          645.9895275747017
+        ],
+        [
+          432,
+          645.9895275747017
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 37,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 37
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          1056,
+          659.5550013089337
+        ],
+        [
+          1045.1849827498372,
+          659.5550013089337
+        ],
+        [
+          1045.1849827498372,
+          623.3656390579167
+        ],
+        [
+          1056,
+          623.3656390579167
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 44,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 45
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          1224,
+          973.7845857323978
+        ],
+        [
+          1234.9584677246821,
+          973.7845857323978
+        ],
+        [
+          1234.9584677246821,
+          1009.0912806114387
+        ],
+        [
+          1248,
+          1009.0912806114387
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 38,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 38
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 39,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 18,
+        "row": 5
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          1104,
+          710.7501672376187
+        ],
+        [
+          1018.1772985346782,
+          710.7501672376187
+        ],
+        [
+          1018.1772985346782,
+          609.166274620168
+        ],
+        [
+          611.841728064875,
+          609.166274620168
+        ],
+        [
+          611.841728064875,
+          835.9582209288952
+        ],
+        [
+          600,
+          835.9582209288952
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 40,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 40
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 24,
+        "row": 6
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 39,
+        "row": 6
+      },
+      "color": "#38b2ac",
+      "locked": false,
+      "pivots": [
+        [
+          744,
+          853.6763417342646
+        ],
+        [
+          1105.5866945078335,
+          853.6763417342646
+        ],
+        [
+          1105.5866945078335,
+          864
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 25,
+        "row": 6
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 38,
+        "row": 6
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          768,
+          874.9380867007079
+        ],
+        [
+          1081.9625334340076,
+          874.9380867007079
+        ],
+        [
+          1081.9625334340076,
+          864
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 26,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 40,
+        "row": 7
+      },
+      "color": "#4299e1",
+      "locked": false,
+      "pivots": [
+        [
+          792,
+          896.1998316671511
+        ],
+        [
+          1129.2108555816592,
+          896.1998316671511
+        ],
+        [
+          1129.2108555816592,
+          888
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 27,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 43,
+        "row": 8
+      },
+      "color": "#8b5e3c",
+      "locked": false,
+      "pivots": [
+        [
+          816,
+          903.2870799892988
+        ],
+        [
+          1200.0833388031365,
+          903.2870799892988
+        ],
+        [
+          1200.0833388031365,
+          912
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 28,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 43,
+        "row": 3
+      },
+      "color": "#4299e1",
+      "locked": false,
+      "pivots": [
+        [
+          840,
+          924.548824955742
+        ],
+        [
+          1237.8819965212574,
+          924.548824955742
+        ],
+        [
+          1237.8819965212574,
+          755.6360732778877
+        ],
+        [
+          1198.9021307494452,
+          755.6360732778877
+        ],
+        [
+          1198.9021307494452,
+          768
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 29,
+        "row": 6
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 37,
+        "row": 6
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": [
+        [
+          1019.5202941299721,
+          864.3813616812199
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 30,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 41,
+        "row": 9
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          888,
+          969.3248539261715
+        ],
+        [
+          1154.978935156669,
+          969.3248539261715
+        ],
+        [
+          1154.978935156669,
+          936
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 31,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 42,
+        "row": 9
+      },
+      "color": "#ed8936",
+      "locked": false,
+      "pivots": [
+        [
+          912,
+          955.9526872806098
+        ],
+        [
+          1178.380226786402,
+          955.9526872806098
+        ],
+        [
+          1178.380226786402,
+          936
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 33,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 44,
+        "row": 3
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          978.9565053980893,
+          888
+        ],
+        [
+          978.9565053980893,
+          881.8487954728002
+        ],
+        [
+          1039.4541740063773,
+          881.8487954728002
+        ],
+        [
+          1039.4541740063773,
+          764.8205184928335
+        ],
+        [
+          1224,
+          764.8205184928335
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 34,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 42,
+        "row": 2
+      },
+      "color": "#ed64a6",
+      "locked": false,
+      "pivots": [
+        [
+          1020.6106378824843,
+          888
+        ],
+        [
+          1020.6106378824843,
+          756.8863980196154
+        ],
+        [
+          1177.3095172285414,
+          756.8863980196154
+        ],
+        [
+          1177.3095172285414,
+          744
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 23,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 23
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 34,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 34
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "8"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "7"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "6"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "5"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 37,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 38,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 39,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 40,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "5"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 41,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "6"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 42,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "7"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 43,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "8"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 44,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "16"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 37,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "15"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 38,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "14"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 39,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "13"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 40,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "12"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 41,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "11"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 42,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "10"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 43,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "9"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 44,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 13,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 14,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 15,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 16,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "5"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 17,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "6"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 18,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "7"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 19,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "8"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 20,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "16"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 13,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "15"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 14,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "14"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 15,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "13"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 16,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "12"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 17,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "11"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 18,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "10"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 19,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c68",
+        "pin": "9"
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 20,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TP",
+        "col": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "BP",
+        "col": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          106.3263075685222,
+          1080
+        ],
+        [
+          106.3263075685222,
+          1433.3171429228114
+        ],
+        [
+          168,
+          1433.3171429228114
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TN",
+        "col": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "BN",
+        "col": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          117.59503240073697,
+          1104
+        ],
+        [
+          117.59503240073697,
+          1467.1233174194558
+        ],
+        [
+          168,
+          1467.1233174194558
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 14,
+        "row": 7
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "BN",
+        "col": 13
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          489.4629518638246,
+          1344
+        ],
+        [
+          489.4629518638246,
+          1462.1149952718047
+        ],
+        [
+          480,
+          1462.1149952718047
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 15,
+        "row": 8
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "BP",
+        "col": 14
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          514.5045626020798,
+          1368
+        ],
+        [
+          514.5045626020798,
+          1435.821303996637
+        ],
+        [
+          504,
+          1435.821303996637
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 13,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TP",
+        "col": 12
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          480,
+          1112.7845254731467
+        ],
+        [
+          468.17758273630784,
+          1112.7845254731467
+        ],
+        [
+          468.17758273630784,
+          1077.7262704395896
+        ],
+        [
+          456,
+          1077.7262704395896
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 14,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TN",
+        "col": 14
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 18,
+        "row": 0
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 25,
+        "row": 7
+      },
+      "color": "#4299e1",
+      "locked": false,
+      "pivots": [
+        [
+          600,
+          1136.7243053389184
+        ],
+        [
+          732.7422001859727,
+          1136.7243053389184
+        ],
+        [
+          732.7422001859727,
+          1343.7683429228114
+        ],
+        [
+          768,
+          1343.7683429228114
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 20,
+        "row": 3
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 26,
+        "row": 8
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": [
+        [
+          716.8157357564425,
+          1224
+        ],
+        [
+          716.8157357564425,
+          1353.058780506704
+        ],
+        [
+          793.7936471658386,
+          1353.058780506704
+        ],
+        [
+          793.7936471658386,
+          1368
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 16,
+        "row": 2
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 28,
+        "row": 9
+      },
+      "color": "#ecc94b",
+      "locked": false,
+      "pivots": [
+        [
+          683.6356015282545,
+          1200
+        ],
+        [
+          683.6356015282545,
+          1380.930093258382
+        ],
+        [
+          841.5730404544292,
+          1380.930093258382
+        ],
+        [
+          841.5730404544292,
+          1392
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 17,
+        "row": 0
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 29,
+        "row": 0
+      },
+      "color": "#ed64a6",
+      "locked": false,
+      "pivots": [
+        [
+          576,
+          1122.1250462785156
+        ],
+        [
+          800.4296740114762,
+          1122.1250462785156
+        ],
+        [
+          800.4296740114762,
+          1159.2867966140861
+        ],
+        [
+          862.8083263604696,
+          1159.2867966140861
+        ],
+        [
+          862.8083263604696,
+          1152
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 19,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 28,
+        "row": 1
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          624,
+          1188
+        ],
+        [
+          840,
+          1188
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 18,
+        "row": 6
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 26,
+        "row": 1
+      },
+      "color": "#8b5e3c",
+      "locked": false,
+      "pivots": [
+        [
+          670.3635478369793,
+          1320
+        ],
+        [
+          764.4767102917696,
+          1201.8755179639695
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 19,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 25,
+        "row": 1
+      },
+      "color": "#ed8936",
+      "locked": false,
+      "pivots": [
+        [
+          746.2986742574515,
+          1201.8755179639695
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 23
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TP",
+        "col": 23
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          704.8661031984527,
+          984
+        ],
+        [
+          704.8661031984527,
+          1084.7800516266689
+        ],
+        [
+          720,
+          1084.7800516266689
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 24
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "TN",
+        "col": 24
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          753.868510925873,
+          1008
+        ],
+        [
+          753.868510925873,
+          1100.5872799258366
+        ],
+        [
+          744,
+          1100.5872799258366
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 8,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          372,
+          936
+        ],
+        [
+          372,
+          1152
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 8,
+        "row": 2
+      },
+      "b": {
+        "type": "hole",
+        "board": 1,
+        "col": 13,
+        "row": 6
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          372.91430891592825,
+          1200
+        ],
+        [
+          372.91430891592825,
+          1315.5655847945193
+        ],
+        [
+          480,
+          1315.5655847945193
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 1,
+        "col": 20,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 1,
+        "bus": "BN",
+        "col": 20
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_25",
+      "text": "Add blue square thing in line 14 & 15.\nMiddle pin in line 14\nRight pin in line 15",
+      "x": 432,
+      "y": 504,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    },
+    {
+      "id": "note_56",
+      "text": "The LED BAR we use is 10 and uses \"resistor network\"(a material)",
+      "x": 720,
+      "y": 504,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    },
+    {
+      "id": "note_57",
+      "text": "Put NE555 pin 3 output to line 19.\nVertically connected with CD4017's 14 pin",
+      "x": 192,
+      "y": 504,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    },
+    {
+      "id": "note_72",
+      "text": "It is 4026 not 4017",
+      "x": 384,
+      "y": 1512,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    }
+  ],
+  "textLabels": []
+}
