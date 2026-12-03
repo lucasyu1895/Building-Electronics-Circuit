@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "name": "Untitled",
+  "boards": [
+    {
+      "index": 0,
+      "cols": 63,
+      "x": 168,
+      "y": 600,
+      "locked": false,
+      "angle": 0,
+      "sizeKey": "full",
+      "rails": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "c3",
+      "kind": "Battery_9V",
+      "x": -89,
+      "y": 672,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "volts": 5,
+        "voltageLabel": "5",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "FourBitAdder7483",
+      "x": 278,
+      "y": 768,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "Capacitor_47uF",
+      "x": 404,
+      "y": 784,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 180,
+        "capacitance": "47µF",
+        "charge": 0,
+        "isCustom": false
+      }
+    },
+    {
+      "id": "c12",
+      "kind": "PushButton",
+      "x": 628,
+      "y": 732,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "on": false
+      }
+    },
+    {
+      "id": "c13",
+      "kind": "Resistor_10k",
+      "x": 648,
+      "y": 662,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "resistance": "10k",
+        "isCustom": false
+      }
+    },
+    {
+      "id": "c14",
+      "kind": "Resistor_1k",
+      "x": 816,
+      "y": 734,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c15",
+      "kind": "LED_GREEN",
+      "x": 768.8275862068965,
+      "y": 602.4827586206898,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 270,
+        "cr": 50,
+        "cg": 200,
+        "cb": 80,
+        "colorName": "green"
+      }
+    }
+  ],
+  "joints": [],
+  "connections": [
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c3",
+        "pin": "+"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          -72,
+          553.1782691647924
+        ],
+        [
+          168,
+          553.1782691647924
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c3",
+        "pin": "-"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          -46,
+          587.4521137207903
+        ],
+        [
+          168,
+          587.4521137207903
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 5,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "5"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "6"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "7"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 11,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "8"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 12,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "16"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 5,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "15"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 6,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "14"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "13"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "12"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "11"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "10"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 11,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c8",
+        "pin": "9"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 12,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 5,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 5
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          288,
+          634.4097348032872
+        ],
+        [
+          295.01183021075707,
+          634.4097348032872
+        ],
+        [
+          295.01183021075707,
+          601.7124870968652
+        ],
+        [
+          288,
+          601.7124870968652
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 12,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 12
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          456,
+          943.2170742528286
+        ],
+        [
+          465.7641237887388,
+          943.2170742528286
+        ],
+        [
+          465.7641237887388,
+          980.7583586564983
+        ],
+        [
+          456,
+          980.7583586564983
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 12,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 12
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 10
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          408,
+          639.2537715005349
+        ],
+        [
+          401.58063755020663,
+          639.2537715005349
+        ],
+        [
+          401.58063755020663,
+          593.2354228766817
+        ],
+        [
+          408,
+          593.2354228766817
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c10",
+        "pin": "B"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 7
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 15,
+        "row": 7
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 15
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          540,
+          864
+        ],
+        [
+          540,
+          960
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 11,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 7
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          432,
+          876.9501641236122
+        ],
+        [
+          515.8126095239663,
+          876.9501641236122
+        ],
+        [
+          515.8126095239663,
+          853.8184356832452
+        ],
+        [
+          553.9119269551591,
+          853.8184356832452
+        ],
+        [
+          553.9119269551591,
+          864
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 19,
+        "row": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 19
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 11,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 20,
+        "row": 1
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          432,
+          682.4755429825543
+        ],
+        [
+          650.6887385336041,
+          682.4755429825543
+        ],
+        [
+          650.6887385336041,
+          696
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 22,
+        "row": 1
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 22
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          709.1935031420292,
+          696
+        ],
+        [
+          709.1935031420292,
+          595.8580992765743
+        ],
+        [
+          696,
+          595.8580992765743
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 27,
+        "row": 4
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          384,
+          898.6704181310159
+        ],
+        [
+          800.2025811177934,
+          898.6704181310159
+        ],
+        [
+          800.2025811177934,
+          766.5496887046428
+        ],
+        [
+          816,
+          766.5496887046428
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c15",
+        "pin": "cathode"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 29
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_9",
+      "text": "We use SN74LS123N IC in here!!!! The one below is wrong, because I can't find it here",
+      "x": 192,
+      "y": 480,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    },
+    {
+      "id": "note_11",
+      "text": "We use Variable Resistor in here, above!!!. The blue square thing.  line 16 is most left. Line 17 is the middle.",
+      "x": 456,
+      "y": 1008,
+      "w": 220,
+      "h": 90,
+      "color": "#c8860a",
+      "fontSize": 14,
+      "fontFamily": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "underline": false
+    }
+  ],
+  "textLabels": []
+}
