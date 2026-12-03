@@ -1,0 +1,1131 @@
+{
+  "schema": 1,
+  "name": "DIPFIX",
+  "boards": [
+    {
+      "index": 0,
+      "cols": 30,
+      "x": 336,
+      "y": 168,
+      "locked": false,
+      "angle": 0,
+      "sizeKey": "half",
+      "rails": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "c2",
+      "kind": "Comparator7485",
+      "x": 638,
+      "y": 336,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "Battery_9V",
+      "x": 79,
+      "y": 168,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "volts": 5,
+        "voltageLabel": "5",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "DIPSwitch",
+      "x": 344,
+      "y": 168,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "states": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "bits": 4,
+        "switchNames": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "DIPSwitch",
+      "x": 488,
+      "y": 168,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "states": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "bits": 4,
+        "switchNames": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "LED_RED",
+      "x": 838.3448275862069,
+      "y": 204.41379310344826,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "cr": 220,
+        "cg": 50,
+        "cb": 50,
+        "colorName": "red"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "LED_GREEN",
+      "x": 982.3448275862069,
+      "y": 204.41379310344826,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "cr": 50,
+        "cg": 200,
+        "cb": 80,
+        "colorName": "green"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "LED_YELLOW",
+      "x": 910.3448275862069,
+      "y": 204.41379310344826,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 0,
+        "cr": 235,
+        "cg": 200,
+        "cb": 40,
+        "colorName": "yellow"
+      }
+    },
+    {
+      "id": "c33",
+      "kind": "Resistor_1k",
+      "x": 912,
+      "y": 350,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c34",
+      "kind": "Resistor_1k",
+      "x": 840,
+      "y": 350,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    },
+    {
+      "id": "c35",
+      "kind": "Resistor_1k",
+      "x": 984,
+      "y": 350,
+      "label": "",
+      "locked": false,
+      "attrs": {
+        "angle": 90,
+        "resistance": "330",
+        "isCustom": true
+      }
+    }
+  ],
+  "joints": [],
+  "connections": [
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c3",
+        "pin": "+"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          96,
+          33.118309732290534
+        ],
+        [
+          328.297086187042,
+          33.118309732290534
+        ],
+        [
+          328.297086187042,
+          168
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c3",
+        "pin": "-"
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          122,
+          92.38927953205571
+        ],
+        [
+          288.53672265373825,
+          92.38927953205571
+        ],
+        [
+          288.53672265373825,
+          187.5695972018949
+        ],
+        [
+          336,
+          187.5695972018949
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 23
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 23,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 26
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 26,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 29
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 29,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 29
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 29
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          1069.0162782496704,
+          168
+        ],
+        [
+          1069.0162782496704,
+          523.1072334901003
+        ],
+        [
+          1032,
+          523.1072334901003
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TN",
+        "col": 0
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          289.78258148545035,
+          192
+        ],
+        [
+          289.78258148545035,
+          545.6574047790971
+        ],
+        [
+          336,
+          545.6574047790971
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "bus",
+        "board": 0,
+        "bus": "TP",
+        "col": 13
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 0
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 14,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 14
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 16
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 20,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BN",
+        "col": 20
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 18,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 25,
+        "row": 8
+      },
+      "color": "#ed8936",
+      "locked": false,
+      "pivots": [
+        [
+          768,
+          446.26961280166705
+        ],
+        [
+          932.880058986468,
+          446.26961280166705
+        ],
+        [
+          932.880058986468,
+          456
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 15,
+        "row": 9
+      },
+      "b": {
+        "type": "bus",
+        "board": 0,
+        "bus": "BP",
+        "col": 15
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 19,
+        "row": 7
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 28,
+        "row": 7
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 8
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 4
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          575.9481191548954,
+          455.81712320041066
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c5",
+        "pin": "S1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 1,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c5",
+        "pin": "S2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 2,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c5",
+        "pin": "S3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 3,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c5",
+        "pin": "S4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 4,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "S1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "S2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "S3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c6",
+        "pin": "S4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 10,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 22,
+        "row": 9
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 17,
+        "row": 9
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          864,
+          472.69533399287394
+        ],
+        [
+          741.5153297857256,
+          472.69533399287394
+        ],
+        [
+          741.5153297857256,
+          480
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 1,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 19,
+        "row": 0
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          360,
+          249.2599720735982
+        ],
+        [
+          792.1499621631154,
+          249.2599720735982
+        ],
+        [
+          792.1499621631154,
+          240
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 20,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 7,
+        "row": 1
+      },
+      "color": "#e53e3e",
+      "locked": false,
+      "pivots": [
+        [
+          816,
+          256.4934909846539
+        ],
+        [
+          504.4166543677892,
+          256.4934909846539
+        ],
+        [
+          504.4166543677892,
+          264
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 2,
+        "row": 1
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 17,
+        "row": 1
+      },
+      "color": "#38b2ac",
+      "locked": false,
+      "pivots": [
+        [
+          384,
+          270.96052880676524
+        ],
+        [
+          744.7302270795282,
+          270.96052880676524
+        ],
+        [
+          744.7302270795282,
+          264
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 8,
+        "row": 2
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 18,
+        "row": 1
+      },
+      "color": "#ed8936",
+      "locked": false,
+      "pivots": [
+        [
+          528,
+          279.8014963647222
+        ],
+        [
+          768.0382324595965,
+          279.8014963647222
+        ],
+        [
+          768.0382324595965,
+          264
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 3,
+        "row": 2
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 2
+      },
+      "color": "#805ad5",
+      "locked": false,
+      "pivots": [
+        [
+          408,
+          295.87598283373484
+        ],
+        [
+          720.6184973760093,
+          295.87598283373484
+        ],
+        [
+          720.6184973760093,
+          288
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 9,
+        "row": 3
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 15,
+        "row": 3
+      },
+      "color": "#48bb78",
+      "locked": false,
+      "pivots": [
+        [
+          552,
+          303.91322606824116
+        ],
+        [
+          696.5067676724902,
+          303.91322606824116
+        ],
+        [
+          696.5067676724902,
+          312
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "hole",
+        "board": 0,
+        "col": 4,
+        "row": 3
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 14,
+        "row": 3
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": [
+        [
+          432,
+          320.79143686070444
+        ],
+        [
+          672.3950379689713,
+          320.79143686070444
+        ],
+        [
+          672.3950379689713,
+          312
+        ]
+      ]
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "1"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "2"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 14,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "3"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 15,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "4"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "5"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 17,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "6"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 18,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "7"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 19,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "8"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 20,
+        "row": 5
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "16"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 13,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "15"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 14,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "14"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 15,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "13"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 16,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "12"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 17,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "11"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 18,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "10"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 19,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    },
+    {
+      "a": {
+        "type": "pin",
+        "partId": "c2",
+        "pin": "9"
+      },
+      "b": {
+        "type": "hole",
+        "board": 0,
+        "col": 20,
+        "row": 4
+      },
+      "color": "#1a1a1a",
+      "locked": false,
+      "pivots": []
+    }
+  ],
+  "notes": [],
+  "textLabels": []
+}
